@@ -43,3 +43,60 @@ section{padding:84px 0}.alt{background:var(--sand)}.sub{color:var(--grey);max-wi
 .page{padding:64px 0 40px}
 footer{background:var(--ink);color:#d6d4cf;padding:48px 0;font-size:.88rem}footer .links{display:flex;gap:24px;flex-wrap:wrap;margin-bottom:20px}footer a{color:#fff}
 footer details{margin-top:12px}footer summary{font:inherit;font-size:.88rem}footer details p{margin-top:8px;max-width:62em}
+
+
+/* ===== CLASSIC PREMIUM — HighEndGlasses ===== */
+:root{
+ --ink:#30251e;--paper:#fbf9f5;--grey:#81766b;--line:#e6ded2;
+ --beige:#e9dfd0;--sand:#f3eee6;--accent:#8b6848;
+}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif}
+p,small,nav,.btn,.lang,button,.sub,footer,.facts,.card small{font-family:Arial,"PingFang SC","Microsoft YaHei",sans-serif}
+header{background:rgba(251,249,245,.97);border-bottom:1px solid #e6ded2}
+header .wrap{min-height:82px}
+.logo{font-size:1.28rem;letter-spacing:.18em;color:#49352a}
+.logo span{color:#8b6848}
+nav a{color:#74675a}
+nav a:hover,nav a[aria-current]{color:#49352a;border-color:#8b6848}
+.lang button[aria-pressed=true]{color:#49352a;font-weight:700}
+.hero{background:#eee5d8}
+.hero .wrap{min-height:610px;gap:6vw}
+.hero h1{max-width:10ch;color:#49352a;font-size:clamp(3rem,6.6vw,5.6rem);letter-spacing:-.035em}
+.hero p{color:#6b5b4b;font-size:1.03rem;line-height:1.9;max-width:28em}
+.hero .art{background:#d9c8b2;overflow:hidden}
+.hero .art svg{width:100%;height:auto;filter:drop-shadow(0 18px 18px #49352a22)}
+.btn{background:#49352a;border-color:#49352a;letter-spacing:.08em;text-transform:uppercase;font-size:.78rem;padding:15px 25px}
+.btn:hover{background:#6b4c39;border-color:#6b4c39}
+.btn.out{color:#49352a;border-color:#8b6848}
+.btn.out:hover{background:#e9dfd0}
+section{padding:94px 0}
+h1,h2,h3{color:#49352a}
+h2{font-size:clamp(2rem,4vw,3rem)}
+.sub{color:#81766b;line-height:1.8}
+.card .pic{background:#eee7dc;padding:0;overflow:hidden}
+.card .pic img{margin:0;width:100%;height:100%;object-fit:cover;transition:transform .55s ease}
+.card:hover .pic img{transform:scale(1.035)}
+.card .pic svg{width:82%;height:auto}
+.card h3{font-size:1.35rem;letter-spacing:.01em}
+.card .price{color:#49352a}
+.type{background:#fbf9f5;border-color:#e6ded2;color:#49352a}
+.type:hover{border-color:#8b6848;background:#f3eee6}
+.type svg{margin-bottom:10px}
+.chip[aria-pressed=true],.tab[aria-pressed=true]{color:#49352a;border-color:#8b6848}
+.chip[aria-pressed=true]{background:#e9dfd0}
+.tab[aria-pressed=true]{border-color:#8b6848}
+.alt{background:#f3eee6}
+.blocks h3{border-color:#8b6848}
+footer{background:#30251e;color:#e9dfd0}
+footer a{color:#f3eee6}
+footer summary{color:#f3eee6}
+@media(max-width:760px){
+ header .wrap{gap:12px;padding-top:12px}
+ .logo{font-size:1.05rem}
+ .hero .wrap{padding-top:48px;padding-bottom:48px}
+ section{padding:66px 0}
+ .grid{gap:26px 14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .card .row{align-items:flex-start;flex-direction:column}
+ .card .btn{width:100%;padding:11px 8px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
