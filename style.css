@@ -33,8 +33,8 @@ section{padding:84px 0}.alt{background:var(--card)}.sub{color:var(--mute);max-wi
 .chip{border:1px solid var(--line);background:none;padding:5px 14px;cursor:pointer;font:inherit;font-size:.88rem;display:inline-flex;align-items:center;gap:7px;color:var(--black)}.chip[aria-pressed=true]{border-color:var(--choc);background:var(--choc);color:var(--ivory)}
 .dot{width:13px;height:13px;border-radius:50%;border:1px solid #0004;display:inline-block}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:36px 24px;margin-top:36px}
-.card .pic{background:var(--card);aspect-ratio:4/5;display:grid;place-items:center;padding:12%;overflow:hidden}
-.card .pic img{margin:-12%;width:124%;height:124%;max-width:none;object-fit:cover}.card .pic svg{width:100%;height:auto}
+.card .pic{background:#fff;aspect-ratio:1/1;display:grid;place-items:center;padding:4%;overflow:hidden}
+.card .pic img{width:100%;height:100%;object-fit:contain}.card .pic svg{width:100%;height:auto}
 .card h3{margin-top:14px}.card small{color:var(--mute);display:block}.card p.d{color:var(--mute);font-size:.9rem;margin-top:4px}
 .card .row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px}.price{font:400 1.15rem Georgia,serif}
 .sw{display:flex;gap:5px;margin-top:6px}.empty{padding:40px 0;color:var(--mute)}.note{color:var(--mute);font-size:.85rem;margin-top:24px}
@@ -50,3 +50,10 @@ footer{background:var(--black);color:#cdbfa8;padding:48px 0;font-size:.88rem}foo
 footer details{margin-top:12px;border-top:1px solid #ffffff22;padding-top:12px}footer summary{font:inherit;font-size:.88rem}footer details p{margin-top:8px;max-width:62em}
 
 .sw{gap:8px;margin-top:10px}.sw button.dot{width:22px;height:22px;padding:0;cursor:pointer}.sw button.dot[aria-pressed=true]{outline:2px solid var(--choc);outline-offset:2px}.cl{margin-top:6px;display:block}
+
+.wa-float{position:fixed;right:16px;bottom:16px;z-index:50;background:#25d366;color:#fff;font-weight:600;padding:12px 18px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25);text-decoration:none}
+.spec{font-size:.85em;opacity:.75;margin:4px 0}
+
+.sw{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.vbtn{border:1px solid #ccc;background:#fff;border-radius:999px;padding:4px 10px;font-size:.85em;cursor:pointer}
+.vbtn[aria-pressed="true"]{background:#191714;color:#fff;border-color:#191714}
