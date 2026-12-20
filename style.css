@@ -59,3 +59,5 @@ footer details{margin-top:12px;border-top:1px solid #ffffff22;padding-top:12px}f
 .vbtn[aria-pressed="true"]{background:#191714;color:#fff;border-color:#191714}
 
 .hero .art{padding:0;overflow:hidden;background:#F4EFE8}.hero .art img{width:100%;height:100%;object-fit:cover;display:block}.tile.img{background:#fff;color:inherit}.tile.img img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;display:block;margin-bottom:14px}.tile.img h3{font-size:1.8rem;margin:.2em 0}.tile .go{font-weight:600;text-decoration:underline}.diffs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}.diff{border-top:1px solid var(--line);padding-top:12px}.diff p{color:var(--muted,#666)}.art2 img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;display:block}.cierre{text-align:center}.cierre .sub{margin-bottom:18px}
+
+.promobar{background:#292622;color:#F4EFE8;text-align:center;padding:8px 12px;font-size:.85rem;letter-spacing:.04em}.pr s{color:#999;font-weight:400;font-size:.9em}.bdg{background:#444;color:#fff;border-radius:4px;padding:1px 6px;font-size:.75em;vertical-align:middle}.ship{color:#777;font-size:.8rem;margin:2px 0 8px}
