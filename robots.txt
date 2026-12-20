@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://andrea-zy-007.github.io/Highendglasses/sitemap.xml
